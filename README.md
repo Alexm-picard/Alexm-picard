@@ -1,42 +1,43 @@
 # Hi, I'm Alex Picard 👋
 
-I build and operate production ML systems end to end: training, serving, drift detection, and automated retraining. Currently an ML Data Associate II at Amazon, based in Boston, and completing an MS in Software Development at Boston University (2027). I love building things at the intersection of machine learning and full-stack engineering.
+I build ML systems end to end: training, serving, drift detection, and retraining. I'm an ML Data Associate II at Amazon in Boston and am completing an MS in Software Development at Boston University (May 2027).
 
 ---
 
 ## 🛠️ Tech Stack
 
-Languages: Python · TypeScript · JavaScript · Java · C/C++
+**Languages:** Python · TypeScript · JavaScript · Java · C/C++
 
-Frameworks & Libraries: React · FastAPI · Spring Boot · Node.js/Express · Flask · PyTorch · TensorFlow
+**Frameworks & Libraries:** React · FastAPI · Spring Boot · Node.js/Express · Flask · PyTorch · TensorFlow
 
-Data & Infrastructure: PostgreSQL · pgvector · Redis · MongoDB · SQLite · Docker · AWS · Git
+**Data & Infrastructure:** PostgreSQL · pgvector · Redis · MongoDB · SQLite · Docker · AWS · Git
 
-AI / ML: Retrieval-augmented generation (RAG) · vector search (HNSW) · ONNX Runtime · LightGBM · LLM evaluation · PINNs
+**AI / ML:** Retrieval-augmented generation (RAG) · vector search (HNSW) · ONNX Runtime · LightGBM · LLM evaluation · PINNs
+
 ---
 
 ## 💼 What I'm Up To
 
-- 🤖 Working as an **ML Data Associate II at Amazon**, engineering high-quality training datasets for LLMs across classification, ranking, and adversarial testing tasks
-- ⚾ Building and operating The Bullpen in production
-- 🎓 Pursuing my **MS in Software Development at Boston University** (2025–2027)
-- 🔬 Previously a **ML Research Assistant** at UMaine's Advanced Structures and Composite Center, building multi-fidelity Physics-Informed Neural Networks in PyTorch
+- 🤖 **ML Data Associate II at Amazon**, engineering high-quality training datasets for LLMs across classification, ranking, and adversarial testing tasks
+- ⚾ **The Bullpen** ran through the 2026 MLB season and is offline for the off-season
+- 🎓 **MS in Software Development at Boston University** (2025–2027)
+- 🔬 Previously an **ML Research Assistant** at UMaine's Advanced Structures and Composites Center, building multi-fidelity physics-informed neural networks in PyTorch
 
 ---
 
 ## 🚀 Featured Projects
 
-### [The Bullpen](https://thebullpen.net)
-Self-hosted baseball analytics platform serving four ML models (LightGBM pitch heads, 30-park multi-head MLP) from a Java 21 / Spring Boot API with in-process ONNX Runtime: p99 34 ms at a verified 300 req/s. Custom ML systems layer built without MLflow: versioned model registry with feature-schema-hash enforcement, shadow A/B routing, PSI and calibration drift detection, and a human-gated retraining queue proven end-to-end (unattended retrain on ~1.2M batted balls in 96.8 minutes, cutting per-park calibration error 10×). Operated with 2,400+ tests, CI-enforced temporal-leakage and ONNX parity checks, 28 Prometheus alerts, and drilled 25-minute restores.
+### [The Bullpen](https://github.com/Alexm-picard/the-bullpen)
+Self-hosted baseball analytics platform that served four ML models (LightGBM pitch models and a 30-park multi-head MLP) through the 2026 MLB season from a Java 21 / Spring Boot API with in-process ONNX Runtime. Hand-built ML systems layer: versioned model registry with feature-schema-hash enforcement, shadow A/B routing, PSI and calibration drift detection, and a human-gated retraining queue (one unattended retrain on ~1.2M batted balls in 96.8 minutes). The post-pitch model beat a logistic-regression baseline (Brier 0.104 vs. 0.149). 2,400+ tests, CI-enforced temporal-leakage and ONNX parity checks, 34 Prometheus alerts, and drilled backup restores.
 
-### [StudyForesight](https://studyforesight.com)
-Production RAG study platform (FastAPI/Python, React 19/TypeScript, Postgres + pgvector): an LLM tutor that answers only from the user's own uploads (PDFs, image OCR, Whisper audio, Word docs), with every answer citing its source passages. Two-stage retrieval (pgvector HNSW search, then MMR reranking) fronted by a Redis semantic cache; fault-tolerant ingestion via dual paths (FastAPI background tasks plus a durable QStash queue) made idempotent with Redis SETNX; Postgres row-level security, per-provider circuit breakers, sliding-window rate limiting, and prompt-injection hardening. ~1,284 tests at 87% coverage.
+### [StudyForesight](https://studyforesight.com) · [repo](https://github.com/Alexm-picard/studyforesight)
+RAG study platform (FastAPI, React 19/TypeScript, Postgres + pgvector, Redis): an LLM tutor that answers only from the user's own uploads (PDFs, image OCR, Whisper audio, Word docs) and cites its source passages. Two-stage retrieval (pgvector HNSW search, then MMR reranking) behind a Redis semantic cache; idempotent ingestion through FastAPI background tasks and a durable QStash queue; per-provider circuit breakers, rate limiting, and prompt-injection hardening. 1,339 backend tests at 86.93% line coverage.
 
-### [Multi-Fidelity PINN](https://github.com/Alexm-picard/ECE471-Final-Project)
-Dual-network physics-informed neural network architecture in PyTorch, combining low-fidelity analytical models with high-fidelity experimental data to predict concrete compressive strength.
+### [Multi-Fidelity PINN](https://github.com/Alexm-picard/Multi-Fidelity-Physics-Informed-Neural-Network)
+ECE 491 Deep Learning final project, built with Max Ernenwein: a PyTorch multi-fidelity physics-informed neural network that corrects a model trained on plentiful low-fidelity data with sparse high-fidelity data, applied to concrete compressive strength. Builds on my multi-fidelity active-learning research at the Advanced Structures and Composites Center.
 
 ### [Cloud Microservices To-Do App](https://github.com/Alexm-picard/COS-442-Cloud-Computing-Final-Project)
-Distributed microservices application: four Flask services behind an Nginx reverse proxy with three Redis instances, orchestrated with Docker Compose and deployed on AWS EC2. Built as the final project for COS 442 (Cloud Computing) at UMaine.
+Four Flask services behind an Nginx reverse proxy with three Redis instances, orchestrated with Docker Compose. First deployed on Jetstream2, then migrated to AWS EC2. Final project for COS 442 (Cloud Computing) at UMaine.
 
 ---
 
