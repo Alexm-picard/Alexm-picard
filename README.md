@@ -10,7 +10,7 @@ I build ML systems end to end: training, serving, drift detection, and retrainin
 
 **Frameworks & Libraries:** React · FastAPI · Spring Boot · Node.js/Express · Flask · PyTorch · TensorFlow
 
-**Data & Infrastructure:** PostgreSQL · pgvector · Redis · MongoDB · SQLite · Docker · AWS · Git
+**Data & Infrastructure:** PostgreSQL · pgvector · Redis · MongoDB · SQLite · Docker · AWS · Git · GitHub Actions (CI/CD)
 
 **AI / ML:** Retrieval-augmented generation (RAG) · vector search (HNSW) · ONNX Runtime · LightGBM · LLM evaluation · PINNs
 
